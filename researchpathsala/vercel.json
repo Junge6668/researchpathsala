@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    { "source": "/api/auth.php", "destination": "/api/auth" },
+    { "source": "/api/public.php", "destination": "/api/public" },
+    { "source": "/api/admin.php", "destination": "/api/admin" },
+    { "source": "/api/forms.php", "destination": "/api/forms" },
+    { "source": "/api/upload.php", "destination": "/api/upload" }
+  ],
+  "functions": {
+    "api/*.js": {
+      "maxDuration": 15
+    }
+  }
+}

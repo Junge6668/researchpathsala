@@ -1,0 +1,14 @@
+{
+  "name": "research-pathsala",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Research Pathsala — static front end + Vercel serverless API (ported from PHP/MySQL)",
+  "dependencies": {
+    "mongodb": "^7.5.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "formidable": "^3.5.1",
+    "@vercel/blob": "^0.27.0",
+    "dotenv": "^16.4.5"
+  }
+}
